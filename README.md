@@ -38,7 +38,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 👨‍💻 Author
 
 **Kartikey**
-- GitHub: [@kartikey-g8](https://github.com/kartikey-g8)
+- GitHub: [@sparshchaudhary2307](https://github.com/sparshchaudhary2307)
 
 ## 🙏 Acknowledgments
 

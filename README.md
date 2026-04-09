@@ -37,7 +37,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👨‍💻 Author
 
-**Kartikey**
+**Sparsh**
 - GitHub: [@sparshchaudhary2307](https://github.com/sparshchaudhary2307)
 
 ## 🙏 Acknowledgments
